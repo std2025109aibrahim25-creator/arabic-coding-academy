@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1120">
+    <meta name="description" content="أكاديمية الكوت: ابدأ رحلتك في تعلم أساسيات تطوير الويب بمسارات HTML وCSS.">
+    <title>أكاديمية الكوت | تعلّم البرمجة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="index.html" aria-label="أكاديمية الكوت - الرئيسية">أكاديمية <span>الكوت</span></a>
+        <nav aria-label="التنقل الرئيسي">
+            <ul>
+                <li><a class="nav-link active" href="index.html" aria-current="page">الرئيسية</a></li>
+                <li><a class="nav-link" href="#team">فريق الأكاديمية</a></li>
+                <li><a class="btn-login header-cta" href="login.html">ابدأ التعلّم</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="eyebrow"><span class="status-dot"></span> بوابتك إلى عالم تطوير الويب</span>
+                <h1>فكرتك الأولى<br><span class="text-gradient">تبدأ بسطر كود.</span></h1>
+                <p class="hero-description">
+                    تعلّم أساسيات البرمجة خطوة بخطوة، من بناء صفحات الويب بـ HTML إلى تنسيقها باستخدام CSS.
+                    ابدأ اليوم، واجعل شغفك بالتقنية مهارة حقيقية.
+                </p>
+                <div class="hero-actions">
+                    <a href="login.html" class="btn-main">ابدأ رحلتك <span aria-hidden="true">←</span></a>
+                    <a href="#learning-path" class="text-link">اكتشف الأكاديمية <span aria-hidden="true">↓</span></a>
+                </div>
+                <div class="hero-highlights" aria-label="مميزات الأكاديمية">
+                    <span><span aria-hidden="true">⌘</span> تعلّم عملي</span>
+                    <span><span aria-hidden="true">◷</span> بالوتيرة التي تناسبك</span>
+                    <span><span aria-hidden="true">⌁</span> بداية سهلة للمبتدئين</span>
+                </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+                <div class="code-window">
+                    <div class="window-top">
+                        <div class="window-dots"><i></i><i></i><i></i></div>
+                        <span>first-page.html</span>
+                    </div>
+                    <pre><code><span class="code-muted">&lt;!DOCTYPE html&gt;</span>
+<span class="code-tag">&lt;html</span> <span class="code-attr">lang</span>=<span class="code-value">"ar"</span><span class="code-tag">&gt;</span>
+  <span class="code-tag">&lt;body&gt;</span>
+    <span class="code-tag">&lt;h1&gt;</span>
+      أهلاً بالعالم!
+    <span class="code-tag">&lt;/h1&gt;</span>
+    <span class="code-tag">&lt;p&gt;</span>
+      هذه بدايتي في البرمجة.
+    <span class="code-tag">&lt;/p&gt;</span>
+  <span class="code-tag">&lt;/body&gt;</span>
+<span class="code-tag">&lt;/html&gt;</span></code></pre>
+                    <div class="code-window-footer"><span class="status-dot"></span> جاهز لبناء شيء رائع</div>
+                </div>
+                <div class="floating-badge html-badge">HTML <span>هيكل الويب</span></div>
+                <div class="floating-badge css-badge">CSS <span>لمستك الإبداعية</span></div>
+            </div>
+        </section>
+
+        <section class="learning-section section-wrap" id="learning-path">
+            <div class="section-heading">
+                <span class="section-kicker">رحلتك التعليمية</span>
+                <h2>تعلّم الأساس، ثم أبدع.</h2>
+                <p>مسارات قصيرة وواضحة تساعدك على بناء أول صفحة ويب بثقة.</p>
+            </div>
+            <div class="learning-grid">
+                <article class="learning-card">
+                    <span class="learning-icon html-icon" aria-hidden="true">&lt;/&gt;</span>
+                    <div>
+                        <span class="card-label">المستوى الأول · متاح</span>
+                        <h3>أساسيات HTML</h3>
+                        <p>تعرّف على عناصر الصفحة، والعناوين، والنصوص، وكيفية بناء هيكل موقعك.</p>
+                    </div>
+                    <a href="login.html" class="card-link" aria-label="ابدأ مسار HTML">ابدأ المسار <span aria-hidden="true">←</span></a>
+                </article>
+                <article class="learning-card">
+                    <span class="learning-icon css-icon" aria-hidden="true">✳</span>
+                    <div>
+                        <span class="card-label">المستوى الثاني · بعد HTML</span>
+                        <h3>تنسيق CSS</h3>
+                        <p>أضف الألوان والتنسيقات إلى صفحاتك، وحوّل الهيكل البسيط إلى تجربة أجمل.</p>
+                    </div>
+                    <a href="login.html" class="card-link" aria-label="استكشف مسار CSS">استكشف المسار <span aria-hidden="true">←</span></a>
+                </article>
+            </div>
+        </section>
+
+        <section class="welcome-section section-wrap">
+            <div class="welcome-copy">
+                <span class="section-kicker">أهلًا بك في الأكاديمية</span>
+                <h2>كل رحلة عظيمة<br>تبدأ بخطوة.</h2>
+                <p>استمع إلى رسالة الترحيب، وتعرّف على هدف الأكاديمية ورحلتك القادمة في تعلّم البرمجة.</p>
+            </div>
+            <div class="audio-card">
+                <div class="audio-icon" aria-hidden="true">♫</div>
+                <div class="audio-copy">
+                    <h3>رسالة ترحيبية</h3>
+                    <p>كلمة لطلاب جامعة واسط</p>
+                </div>
+                <audio controls preload="none" aria-label="رسالة ترحيبية من الأكاديمية">
+                    <source src="welcome.mp3" type="audio/mpeg">
+                    متصفحك لا يدعم تشغيل الصوت.
+                </audio>
+            </div>
+        </section>
+
+        <section class="team-section section-wrap" id="team">
+            <div class="section-heading">
+                <span class="section-kicker">صاحب المشروع</span>
+                <h2>أكاديمية لتعلّم البرمجة.</h2>
+                <p>مشروع تعليمي يقدّم بداية عملية في تطوير الويب.</p>
+            </div>
+            <div class="founders-grid">
+                <article class="founder-card">
+                    <div class="avatar-container"><img src="ahmed.jpg" alt="أحمد عمر إبراهيم"></div>
+                    <h3>أحمد عمر إبراهيم</h3>
+                    <p class="founder-role">واجهة المستخدم وتطوير الواجهة الأمامية</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="closing-cta">
+            <span class="section-kicker">مستعد للانطلاق؟</span>
+            <h2>مستقبلك الرقمي يبدأ من هنا.</h2>
+            <a href="login.html" class="btn-main">ادخل إلى بوابة التعلّم <span aria-hidden="true">←</span></a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="logo footer-logo" href="index.html">أكاديمية <span>الكوت</span></a>
+        <p>مشروع طلابي · جامعة واسط · كلية علوم الحاسوب</p>
+        <p class="footer-supervisor">بإشراف الدكتور محمد حسين غالب</p>
+        <span class="copyright">© 2026 أكاديمية الكوت</span>
+    </footer>
+</body>
+</html>

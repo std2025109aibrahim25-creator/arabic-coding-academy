@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1120">
+    <title>المسارات التعليمية | أكاديمية الكوت</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="index.html">أكاديمية <span>الكوت</span></a>
+        <a href="index.html" class="nav-link">العودة للرئيسية</a>
+    </header>
+
+    <main class="lesson-main">
+        <div class="lesson-heading">
+            <span class="section-kicker">ابدأ من هنا</span>
+            <h1>مسارك التعليمي</h1>
+            <p>شاهد الدرس، جرّب بنفسك، ثم أجب عن التحدي لفتح المسار التالي.</p>
+        </div>
+
+        <section class="learning-progress" aria-label="تقدمك في المسارات">
+            <div class="progress-heading">
+                <h2>تقدمك</h2>
+                <span id="progress-label">0 من 2 درسين</span>
+            </div>
+            <progress id="course-progress" max="2" value="0" aria-label="الدروس المكتملة"></progress>
+            <p id="progress-note">أكمل الفيديو والتحدي في كل درس لحفظ تقدمك.</p>
+        </section>
+
+        <div class="path-grid" role="group" aria-label="المسارات التعليمية">
+            <button class="path-card" id="html-card" type="button" aria-controls="html-area" aria-pressed="false">
+                <span class="path-card-icon" aria-hidden="true">🌐</span>
+                <h2>مسار HTML</h2>
+                <p id="html-desc">متاح الآن · الدرس الأول</p>
+            </button>
+            <button class="path-card" id="css-card" type="button" aria-controls="css-area" aria-pressed="false" disabled>
+                <span class="path-card-icon" aria-hidden="true">🎨</span>
+                <h2>مسار CSS</h2>
+                <p id="css-desc">أكمل درس HTML لفتح المسار</p>
+            </button>
+        </div>
+
+        <section id="html-area" class="lesson-area" aria-labelledby="html-title">
+            <h2 id="html-title">الدرس الأول: أساسيات هيكلة الويب (HTML)</h2>
+            <video id="videoHTML" controls preload="metadata">
+                <source src="lesson2.mp4" type="video/mp4">
+                متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+
+            <section class="editor-panel" aria-labelledby="editor-title">
+                <div class="editor-heading">
+                    <div>
+                        <h3 id="editor-title">جرّب بنفسك</h3>
+                        <p>عدّل الكود وشاهد النتيجة مباشرة.</p>
+                    </div>
+                    <button class="editor-reset" id="reset-editor" type="button">استعادة المثال</button>
+                </div>
+                <label class="sr-only" for="html-editor">محرر HTML</label>
+                <textarea id="html-editor" rows="7" spellcheck="false" aria-describedby="editor-help">&lt;h1&gt;مرحبًا بالعالم&lt;/h1&gt;
+&lt;p&gt;هذه أول صفحة لي.&lt;/p&gt;</textarea>
+                <p class="sr-only" id="editor-help">اكتب HTML لمشاهدة معاينة آمنة أسفل المحرر.</p>
+                <h4 class="preview-title">المعاينة</h4>
+                <iframe id="html-preview" title="معاينة كود HTML" sandbox=""></iframe>
+            </section>
+
+            <form class="quiz-panel" id="html-quiz" method="post" aria-labelledby="html-quiz-title">
+                <h3 id="html-quiz-title">تحدّي HTML</h3>
+                <p class="quiz-instructions">أجب عن الأسئلة الثلاثة؛ تحتاج إلى إجابتين صحيحتين على الأقل لإكمال الدرس.</p>
+                <fieldset class="quiz-question">
+                    <legend>1. ما دور HTML في صفحة الويب؟</legend>
+                    <label><input type="radio" name="q1" value="style" required> تنسيق الألوان</label>
+                    <label><input type="radio" name="q1" value="structure"> بناء هيكل الصفحة</label>
+                    <label><input type="radio" name="q1" value="database"> تخزين بيانات الموقع</label>
+                </fieldset>
+                <fieldset class="quiz-question">
+                    <legend>2. أي وسم يُستخدم للفقرة النصية؟</legend>
+                    <label><input type="radio" name="q2" value="p" required> &lt;p&gt;</label>
+                    <label><input type="radio" name="q2" value="img"> &lt;img&gt;</label>
+                    <label><input type="radio" name="q2" value="head"> &lt;head&gt;</label>
+                </fieldset>
+                <fieldset class="quiz-question">
+                    <legend>3. ماذا يعبّر عنه الوسم &lt;h1&gt; غالبًا؟</legend>
+                    <label><input type="radio" name="q3" value="main-heading" required> العنوان الرئيسي</label>
+                    <label><input type="radio" name="q3" value="image"> صورة</label>
+                    <label><input type="radio" name="q3" value="link"> رابط</label>
+                </fieldset>
+                <button class="btn-login quiz-submit" type="submit">تحقق من إجاباتي</button>
+                <p class="quiz-result" id="html-quiz-result" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section id="css-area" class="lesson-area" aria-labelledby="css-title">
+            <h2 id="css-title">الدرس الثاني: سحر التنسيق والألوان (CSS)</h2>
+            <video id="videoCSS" controls preload="metadata">
+                <source src="css_lesson.mp4" type="video/mp4">
+                متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+            <pre class="code-box"><code>h1 { color: #38c98c; text-align: center; }</code></pre>
+            <form class="quiz-panel" id="css-quiz" method="post" aria-labelledby="css-quiz-title">
+                <h3 id="css-quiz-title">تحدّي CSS</h3>
+                <p class="quiz-instructions">أجب عن الأسئلة الثلاثة؛ تحتاج إلى إجابتين صحيحتين على الأقل لإكمال الدرس.</p>
+                <fieldset class="quiz-question">
+                    <legend>1. ما الاستخدام الأساسي لـ CSS؟</legend>
+                    <label><input type="radio" name="q1" value="style" required> تنسيق مظهر الصفحة</label>
+                    <label><input type="radio" name="q1" value="server"> تشغيل الخادم</label>
+                    <label><input type="radio" name="q1" value="database"> إنشاء قاعدة بيانات</label>
+                </fieldset>
+                <fieldset class="quiz-question">
+                    <legend>2. إلى ماذا يشير المحدد h1؟</legend>
+                    <label><input type="radio" name="q2" value="headings" required> عناصر العنوان h1</label>
+                    <label><input type="radio" name="q2" value="paragraphs"> الفقرات فقط</label>
+                    <label><input type="radio" name="q2" value="images"> الصور فقط</label>
+                </fieldset>
+                <fieldset class="quiz-question">
+                    <legend>3. ما الذي تغيّره الخاصية color؟</legend>
+                    <label><input type="radio" name="q3" value="text-color" required> لون النص</label>
+                    <label><input type="radio" name="q3" value="spacing"> المسافة بين العناصر</label>
+                    <label><input type="radio" name="q3" value="width"> عرض العنصر</label>
+                </fieldset>
+                <button class="btn-login quiz-submit" type="submit">تحقق من إجاباتي</button>
+                <p class="quiz-result" id="css-quiz-result" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <p id="lesson-status" class="lesson-status" role="status" aria-live="polite"></p>
+    </main>
+
+    <footer class="site-footer lesson-footer">
+        <a class="logo footer-logo" href="index.html">أكاديمية <span>الكوت</span></a>
+        <p>مشروع طلابي · جامعة واسط · كلية علوم الحاسوب</p>
+        <span class="copyright">© 2026 أكاديمية الكوت</span>
+    </footer>
+
+    <script>
+        const htmlCard = document.getElementById('html-card');
+        const cssCard = document.getElementById('css-card');
+        const htmlArea = document.getElementById('html-area');
+        const cssArea = document.getElementById('css-area');
+        const htmlVideo = document.getElementById('videoHTML');
+        const cssVideo = document.getElementById('videoCSS');
+        const lessonStatus = document.getElementById('lesson-status');
+        const htmlQuiz = document.getElementById('html-quiz');
+        const cssQuiz = document.getElementById('css-quiz');
+        const progressKey = 'alkoot-academy-progress-v1';
+        let progressStorageAvailable = true;
+
+        function readProgress() {
+            try {
+                const saved = window.localStorage.getItem(progressKey);
+                const parsed = saved ? JSON.parse(saved) : {};
+                const htmlCompleted = parsed.html === true;
+                return {
+                    html: htmlCompleted,
+                    css: htmlCompleted && parsed.css === true
+                };
+            } catch (error) {
+                progressStorageAvailable = false;
+                console.error('تعذر قراءة التقدم المحفوظ.', error);
+                return { html: false, css: false };
+            }
+        }
+
+        const progress = readProgress();
+
+        function saveProgress() {
+            try {
+                window.localStorage.setItem(progressKey, JSON.stringify(progress));
+                return true;
+            } catch (error) {
+                progressStorageAvailable = false;
+                console.error('تعذر حفظ تقدم التعلّم.', error);
+                return false;
+            }
+        }
+
+        function updateProgress() {
+            const completedLessons = Number(progress.html) + Number(progress.css);
+            document.getElementById('course-progress').value = completedLessons;
+            document.getElementById('progress-label').textContent = completedLessons + ' من 2 درسين';
+            document.getElementById('progress-note').textContent = progress.css
+                ? 'أكملت المسارين بنجاح. أحسنت!'
+                : progress.html
+                    ? 'أكملت HTML؛ مسار CSS أصبح متاحًا.'
+                    : 'أكمل الفيديو والتحدي في كل درس لحفظ تقدمك.';
+            if (!progressStorageAvailable) {
+                document.getElementById('progress-note').textContent =
+                    'تعذر استخدام التخزين المحلي؛ سيبقى تقدمك متاحًا خلال هذه الجلسة فقط.';
+            }
+            document.getElementById('html-desc').textContent = progress.html
+                ? 'مكتمل ✓'
+                : 'متاح الآن · الدرس الأول';
+            cssCard.disabled = !progress.html;
+            document.getElementById('css-desc').textContent = progress.css
+                ? 'مكتمل ✓'
+                : progress.html
+                    ? 'متاح الآن · الدرس الثاني'
+                    : 'أكمل درس HTML لفتح المسار';
+        }
+
+        function checkQuiz(event, form, lessonType, correctAnswers) {
+            event.preventDefault();
+            let score = 0;
+            Object.keys(correctAnswers).forEach(function (question) {
+                if (form.elements[question].value === correctAnswers[question]) {
+                    score += 1;
+                }
+            });
+
+            const result = document.getElementById(lessonType + '-quiz-result');
+            if (score < 2) {
+                result.textContent = 'نتيجتك ' + score + ' من 3. راجع الدرس وحاول مرة أخرى.';
+                return;
+            }
+
+            progress[lessonType] = true;
+            const saved = saveProgress();
+            updateProgress();
+            result.textContent = 'أحسنت! إجابتك ' + score + ' من 3، وأكملت الدرس.';
+            lessonStatus.textContent = saved
+                ? 'تم حفظ تقدمك على هذا الجهاز.'
+                : 'اكتمل الدرس، لكن تعذر حفظ التقدم على هذا الجهاز.';
+        }
+
+        function openLesson(type) {
+            const isHtml = type === 'html';
+            const activeArea = isHtml ? htmlArea : cssArea;
+            const inactiveArea = isHtml ? cssArea : htmlArea;
+            const activeCard = isHtml ? htmlCard : cssCard;
+            const inactiveCard = isHtml ? cssCard : htmlCard;
+            const inactiveVideo = isHtml ? cssVideo : htmlVideo;
+
+            inactiveVideo.pause();
+            inactiveArea.classList.remove('is-visible');
+            activeArea.classList.add('is-visible');
+            activeCard.setAttribute('aria-pressed', 'true');
+            inactiveCard.setAttribute('aria-pressed', 'false');
+            lessonStatus.textContent = '';
+            activeArea.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        htmlCard.addEventListener('click', function () {
+            openLesson('html');
+        });
+
+        cssCard.addEventListener('click', function () {
+            openLesson('css');
+        });
+
+        htmlVideo.addEventListener('ended', function () {
+            htmlQuiz.classList.add('is-available');
+            lessonStatus.textContent = 'انتهى فيديو HTML. أجب عن التحدي لإكمال الدرس وفتح CSS.';
+        });
+
+        cssVideo.addEventListener('ended', function () {
+            cssQuiz.classList.add('is-available');
+            lessonStatus.textContent = 'انتهى فيديو CSS. أجب عن التحدي لإكمال المسار.';
+        });
+
+        htmlQuiz.addEventListener('submit', function (event) {
+            checkQuiz(event, htmlQuiz, 'html', {
+                q1: 'structure',
+                q2: 'p',
+                q3: 'main-heading'
+            });
+        });
+
+        cssQuiz.addEventListener('submit', function (event) {
+            checkQuiz(event, cssQuiz, 'css', {
+                q1: 'style',
+                q2: 'headings',
+                q3: 'text-color'
+            });
+        });
+
+        const htmlEditor = document.getElementById('html-editor');
+        const htmlPreview = document.getElementById('html-preview');
+        const starterCode = htmlEditor.value;
+
+        function updatePreview() {
+            const policy = "default-src 'none'; img-src data:; style-src 'unsafe-inline';";
+            htmlPreview.srcdoc = '<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">' +
+                '<meta http-equiv="Content-Security-Policy" content="' + policy + '">' +
+                '<style>body{font-family:Arial,sans-serif;padding:16px;color:#182230}h1{color:#16845b}</style>' +
+                '</head><body>' + htmlEditor.value + '</body></html>';
+        }
+
+        htmlEditor.addEventListener('input', updatePreview);
+        document.getElementById('reset-editor').addEventListener('click', function () {
+            htmlEditor.value = starterCode;
+            updatePreview();
+            htmlEditor.focus();
+        });
+
+        updateProgress();
+        updatePreview();
+    </script>
+</body>
+</html>
